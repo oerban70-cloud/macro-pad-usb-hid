@@ -7,7 +7,7 @@ yang mengetik. Bekerja di aplikasi edit video apa pun (CapCut, Premiere,
 DaVinci Resolve, Kdenlive) tanpa driver dan tanpa software tambahan.
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/MlLtM84gN_4
 
 ## Komponen
 
