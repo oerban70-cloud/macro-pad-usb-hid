@@ -1,3 +1,8 @@
+/*
+ * Video YouTube (Short): https://youtube.com/shorts/MlLtM84gN_4
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
 // Macro Pad USB HID — 4 tombol + rotary encoder KY-040 untuk shortcut edit video
 //
 // Cara kerja:
